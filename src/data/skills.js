@@ -1,0 +1,15 @@
+export const skills = [
+  { name: "Java", icon: "https://img.icons8.com/color/96/java-coffee-cup-logo.png" },
+  { name: "Spring Boot", icon: "https://img.icons8.com/color/96/spring-logo.png" },
+  { name: "Spring AI", icon: "https://img.icons8.com/color/96/artificial-intelligence.png" },
+  { name: "React.js", icon: "https://img.icons8.com/color/96/react-native.png" },
+  { name: "TypeScript", icon: "https://img.icons8.com/color/96/typescript.png" },
+  { name: "Tailwind CSS", icon: "https://img.icons8.com/color/96/tailwindcss.png" },
+  { name: "MySQL", icon: "https://img.icons8.com/color/96/mysql-logo.png" },
+  { name: "MongoDB", icon: "https://img.icons8.com/color/96/mongodb.png" },
+  { name: "Hibernate", icon: "https://img.icons8.com/color/96/hibernate.png" },
+  { name: "JWT + Security", icon: "https://img.icons8.com/color/96/shield.png" },
+  { name: "REST APIs", icon: "https://img.icons8.com/color/96/api.png" },
+  { name: "Microservices", icon: "https://img.icons8.com/?size=100&id=NHf3Nw8jio00&format=png&color=000000" },
+  { name: "Node.js", icon: "https://img.icons8.com/color/96/nodejs.png" },
+];
