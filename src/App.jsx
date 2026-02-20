@@ -10,6 +10,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import AIChat from './components/AIChat';
 import ProjectModal from './components/ProjectModal';
+import CareerRoadmap from './components/Resume';
 
 function App() {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -30,6 +31,7 @@ function App() {
               <Hero scrollTo={scrollTo} />
               <About />
               <Skills />
+              <CareerRoadmap />
               <ResumePage compact={true} />
               <Projects onProjectClick={setSelectedProject} />
               <Contact />
